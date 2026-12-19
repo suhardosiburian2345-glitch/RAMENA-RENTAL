@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitur | RAMENA RENTAL</title>
+    <link rel="stylesheet" href="css/fitur.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">
+        RAMENA <span>RENTAL</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="fitur.html" class="active">Fitur</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="subtitle">LAYANAN RAMENA RENTAL</span>
+
+            <h1>Kemudahan dalam Setiap Perjalanan</h1>
+
+            <p>
+                Nikmati berbagai fasilitas dan layanan penyewaan kendaraan
+                yang dirancang untuk memberikan kenyamanan, kemudahan,
+                serta pengalaman perjalanan terbaik.
+            </p>
+
+            <a href="#layanan" class="btn">Jelajahi Fitur</a>
+        </div>
+    </section>
+
+    <section class="intro" id="layanan">
+
+        <span class="section-label">LAYANAN KAMI</span>
+
+        <h2>Fitur Unggulan RAMENA RENTAL</h2>
+
+        <p class="intro-description">
+            Kami menyediakan berbagai kemudahan untuk membantu pelanggan
+            mendapatkan layanan penyewaan kendaraan dengan lebih praktis.
+        </p>
+
+        <div class="feature-grid">
+
+            <article class="feature-card">
+                <div class="feature-number">01</div>
+                <h3>Pilihan Kendaraan</h3>
+                <p>
+                    Tersedia berbagai pilihan kendaraan yang dapat disesuaikan
+                    dengan kebutuhan perjalanan Anda.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-number">02</div>
+                <h3>Pemesanan Mudah</h3>
+                <p>
+                    Pelanggan dapat menghubungi kami untuk menanyakan
+                    ketersediaan dan melakukan pemesanan kendaraan.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-number">03</div>
+                <h3>Informasi Tarif</h3>
+                <p>
+                    Dapatkan informasi tarif penyewaan secara jelas
+                    sebelum melakukan pemesanan.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-number">04</div>
+                <h3>Waktu Fleksibel</h3>
+                <p>
+                    Pilih durasi penyewaan sesuai kebutuhan perjalanan
+                    dan kesepakatan dengan pihak rental.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-number">05</div>
+                <h3>Informasi Lokasi</h3>
+                <p>
+                    Pelanggan dapat menghubungi kami untuk memperoleh
+                    informasi lokasi dan petunjuk menuju rental.
+                </p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-number">06</div>
+                <h3>Layanan Konsultasi</h3>
+                <p>
+                    Tanyakan kebutuhan penyewaan kendaraan secara langsung
+                    melalui layanan komunikasi kami.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="calculator">
+
+        <div class="calculator-info">
+            <span class="section-label">ESTIMASI PENYEWAAN</span>
+
+            <h2>Hitung Perkiraan Biaya Rental</h2>
+
+            <p>
+                Gunakan kalkulator berikut untuk menghitung estimasi
+                biaya penyewaan berdasarkan tarif yang dimasukkan.
+                Harga akhir tetap dikonfirmasi kepada pihak RAMENA RENTAL.
+            </p>
+        </div>
+
+        <div class="calculator-box">
+
+            <h3>Kalkulator Penyewaan</h3>
+
+            <label for="nama">Nama Pelanggan</label>
+            <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+            <label for="durasi">Durasi Penyewaan (hari)</label>
+            <input type="number" id="durasi" min="1" step="1"
+                   placeholder="Contoh: 2">
+
+            <label for="tarif">Tarif per Hari (Rp)</label>
+            <input type="number" id="tarif" min="1" step="1000"
+                   value="100000">
+
+            <button type="button" id="hitungBtn" class="btn calculate-btn">
+                Hitung Estimasi
+            </button>
+
+            <div class="result" id="hasil">
+                Estimasi biaya akan muncul di sini.
+            </div>
+
+            <a href="#" id="pesanWA" class="btn whatsapp-btn"
+               target="_blank" rel="noopener" hidden>
+                Pesan melalui WhatsApp
+            </a>
+
+        </div>
+    </section>
+
+    <section class="requirements">
+
+        <span class="section-label">SEBELUM MENYEWA</span>
+
+        <h2>Persyaratan Penyewaan</h2>
+
+        <p class="requirements-intro">
+            Agar proses penyewaan berjalan lancar, berikut beberapa
+            hal yang perlu dipersiapkan pelanggan.
+        </p>
+
+        <div class="requirement-list">
+
+            <div class="requirement-item">
+                <span>01</span>
+                <p>Menyiapkan identitas diri yang masih berlaku.</p>
+            </div>
+
+            <div class="requirement-item">
+                <span>02</span>
+                <p>Menentukan kendaraan yang ingin disewa.</p>
+            </div>
+
+            <div class="requirement-item">
+                <span>03</span>
+                <p>Mengonfirmasi tanggal dan durasi penyewaan.</p>
+            </div>
+
+            <div class="requirement-item">
+                <span>04</span>
+                <p>Menyepakati tarif serta ketentuan penyewaan.</p>
+            </div>
+
+            <div class="requirement-item">
+                <span>05</span>
+                <p>Memastikan seluruh persyaratan dari pihak rental terpenuhi.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="faq-section">
+
+        <span class="section-label">INFORMASI PELANGGAN</span>
+
+        <h2>Pertanyaan yang Sering Diajukan</h2>
+
+        <div class="faq-container">
+
+            <details class="faq-item">
+                <summary>Bagaimana cara menyewa kendaraan?</summary>
+                <p>
+                    Hubungi pihak RAMENA RENTAL, pilih kendaraan,
+                    lalu konfirmasikan jadwal dan ketentuan penyewaan.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Apakah bisa bertanya tentang tarif terlebih dahulu?</summary>
+                <p>
+                    Tentu. Pelanggan dapat menghubungi pihak rental
+                    untuk mendapatkan informasi tarif dan ketersediaan kendaraan.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Apakah durasi penyewaan bisa disesuaikan?</summary>
+                <p>
+                    Durasi penyewaan dapat dibicarakan dan disepakati
+                    bersama pihak RAMENA RENTAL.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Bagaimana cara mengetahui lokasi rental?</summary>
+                <p>
+                    Silakan hubungi pihak rental untuk memperoleh
+                    informasi alamat dan petunjuk lokasi.
+                </p>
+            </details>
+
+        </div>
+    </section>
+
+    <section class="closing">
+
+        <span class="section-label">RAMENA RENTAL</span>
+
+        <h2>Siap Memulai Perjalanan Anda?</h2>
+
+        <p>
+            Hubungi RAMENA RENTAL dan temukan layanan penyewaan
+            kendaraan yang sesuai dengan kebutuhan Anda.
+        </p>
+
+        <a href="kontak.html" class="btn">Hubungi Kami</a>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <h3>RAMENA RENTAL</h3>
+    <p>Layanan penyewaan kendaraan untuk perjalanan Anda.</p>
+    <small>&copy; 2026 RAMENA RENTAL. Semua Hak Dilindungi.</small>
+</footer>
+
+<script src="js/fitur.js"></script>
+
+</body>
+</html>
